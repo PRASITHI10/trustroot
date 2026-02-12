@@ -1,0 +1,60 @@
+{
+    "expo": {
+        "name": "TrustRoot Guardian",
+        "slug": "trustroot-guardian",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "userInterfaceStyle": "light",
+        "splash": {
+            "image": "./assets/splash.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#059669"
+        },
+        "assetBundlePatterns": [
+            "**/*"
+        ],
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "io.trustroot.guardian",
+            "infoPlist": {
+                "NSCameraUsageDescription": "This app needs camera access to capture field evidence for forest health verification.",
+                "NSLocationWhenInUseUsageDescription": "This app needs location access to verify your presence at the protected plot.",
+                "NSPhotoLibraryUsageDescription": "This app needs photo library access to select evidence images."
+            }
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#059669"
+            },
+            "package": "io.trustroot.guardian",
+            "permissions": [
+                "CAMERA",
+                "ACCESS_FINE_LOCATION",
+                "ACCESS_COARSE_LOCATION",
+                "READ_EXTERNAL_STORAGE",
+                "WRITE_EXTERNAL_STORAGE"
+            ]
+        },
+        "web": {
+            "favicon": "./assets/favicon.png"
+        },
+        "plugins": [
+            "expo-router",
+            [
+                "expo-camera",
+                {
+                    "cameraPermission": "Allow Blue Carbon MRV to access your camera for field evidence."
+                }
+            ],
+            [
+                "expo-location",
+                {
+                    "locationAlwaysAndWhenInUsePermission": "Allow Blue Carbon MRV to use your location for GPS tagging."
+                }
+            ]
+        ],
+        "scheme": "bluecarbon"
+    }
+}

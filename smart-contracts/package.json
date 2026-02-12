@@ -1,0 +1,15 @@
+{
+    "name": "trustroot-contracts",
+    "version": "1.0.0",
+    "description": "Smart Contracts for TrustRoot",
+    "scripts": {
+        "test": "npx hardhat test",
+        "compile": "npx hardhat compile",
+        "deploy": "npx hardhat run scripts/deploy.js"
+    },
+    "devDependencies": {
+        "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+        "hardhat": "^2.22.3",
+        "dotenv": "^16.4.5"
+    }
+}
